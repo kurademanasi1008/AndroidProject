@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BMI body mark index</string>
+    <string name="bmi">Calculate BMI</string>
+    <string name="weight">Enter your weight</string>
+    <string name="hfeet">Enter height(ft)</string>
+    <string name="hinches">Enter height(ic)</string>
+</resources>
